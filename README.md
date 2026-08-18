@@ -14,32 +14,32 @@ Traditional search engines rely solely on exact keyword matching, which struggle
 
 ##  Key Features
 
-- ** Multi-Format Document Ingestion**:
+- **Multi-Format Document Ingestion**:
   - Automatically parses `.pdf`, `.pptx`, `.docx`, and `.txt` files from local college folders.
   - Automatically preserves document hierarchies, slide numbers, page numbers, and section headers.
   - Generates overlapping sliding-window passages (~100–120 words) with metadata.
   - Optional Wikipedia enrichment for foundational subject topics.
 
-- ** Multi-Stage Hybrid Retrieval**:
+- **Multi-Stage Hybrid Retrieval**:
   - **Dense Semantic Retrieval**: Bi-Encoder (`all-MiniLM-L6-v2`) generating 384-dimensional dense vectors stored in a FAISS `IndexFlatIP` index (cosine similarity).
   - **Sparse Lexical Retrieval**: TF-IDF vectorizer with sublinear term frequency scaling and n-gram analysis.
   - **Reciprocal Rank Fusion (RRF)**: Combines dense and sparse rankings with configurable smoothing parameter ($k=60$).
 
-- ** Neural Re-Ranking**:
+- **Neural Re-Ranking**:
   - Employs a Cross-Encoder (`cross-encoder/ms-marco-MiniLM-L-6-v2`) over the top candidates to compute joint token-level query-document attention scores.
 
-- ** Extractive QA & Conversational RAG**:
+- **Extractive QA & Conversational RAG**:
   - **Extractive QA Reader**: Uses `deepset/roberta-base-squad2` to pinpoint exact span answers directly within course materials.
   - **RAG Academic Assistant**: Conversational assistant with cited document references grounded in your lecture notes.
   - **Text-to-Speech (TTS)**: Built-in audio playback for extracted answers using `gTTS`.
 
-- ** Voice Search & Multi-Backend Speech Recognition**:
+- **Voice Search & Multi-Backend Speech Recognition**:
   - Supports microphone audio query input with automated speech-to-text transcription via Google SpeechRecognition, Hugging Face Whisper, or OpenAI Whisper.
 
-- ** 2D Vector Space Projection & Cluster Visualization**:
+- **2D Vector Space Projection & Cluster Visualization**:
   - Interactive PCA dimensionality reduction to project high-dimensional document embeddings and user queries onto a 2D scatter plot using Plotly.
 
-- ** Built-in Evaluation Benchmark**:
+- **Built-in Evaluation Benchmark**:
   - Quantitative benchmark measuring **Precision@K**, **Mean Reciprocal Rank (MRR)**, latency, and hit-rate across Keyword, Semantic, and Hybrid+Re-rank engines.
 
 ---
