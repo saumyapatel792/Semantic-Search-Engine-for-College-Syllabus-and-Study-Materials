@@ -40,7 +40,7 @@ Traditional search engines rely solely on exact keyword matching, which struggle
   - Interactive PCA dimensionality reduction to project high-dimensional document embeddings and user queries onto a 2D scatter plot using Plotly.
 
 - **Built-in Evaluation Benchmark**:
-  - Quantitative benchmark measuring **Precision@K**, **Mean Reciprocal Rank (MRR)**, latency, and hit-rate across Keyword, Semantic, and Hybrid+Re-rank engines.
+  - Quantitative benchmark measuring **Precision**, **Mean Reciprocal Rank (MRR)**, latency, and hit-rate across Keyword, Semantic, and Hybrid+Re-rank engines.
 
 ---
 
