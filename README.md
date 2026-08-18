@@ -4,10 +4,9 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.58.0-FF4B4B.svg?style=for-the-badge&logo=Streamlit&logoColor=white)](https://streamlit.io/)
 [![FAISS](https://img.shields.io/badge/FAISS-CPU%20Vector%20Index-green.svg?style=for-the-badge)](https://github.com/facebookresearch/faiss)
 [![Sentence Transformers](https://img.shields.io/badge/Sentence--Transformers-all--MiniLM--L6--v2-orange.svg?style=for-the-badge)](https://www.sbert.net/)
-[![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers-yellow.svg?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/)
-[![License](https://img.shields.io/badge/License-MIT-purple.svg?style=for-the-badge)](LICENSE)
 
-An intelligent, lightweight, and CPU-friendly **Semantic Search, Hybrid Retrieval, and Conversational RAG Engine** designed specifically for university course syllabi, lecture presentations (`.pptx`), textbooks/handouts (`.pdf`), revision documents (`.docx`), and lecture notes (`.txt`).
+
+An intelligent, lightweight, and CPU-friendly **Semantic Search, Hybrid Retrieval, and Conversational RAG Engine** designed specifically for university course syllabus, lecture presentations (`.pptx`), textbooks/handouts (`.pdf`), revision documents (`.docx`), and lecture notes (`.txt`).
 
 Traditional search engines rely solely on exact keyword matching, which struggles when students search conceptually (e.g., searching for *"how biological brains compare to artificial networks"* when the lecture slide is titled *"MSC_BNN vs ANN.pptx"*). This project bridges that semantic gap by mapping queries and academic documents into high-dimensional vector spaces, combining lexical and dense retrievals, re-ranking with cross-encoders, and providing extractive question answering with full reference citations.
 
