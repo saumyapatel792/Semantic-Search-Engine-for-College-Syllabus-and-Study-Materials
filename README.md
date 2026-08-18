@@ -78,7 +78,7 @@ graph TD
 ├── data_prep.py            # Step 1: Document parser, chunker & Wikipedia enricher
 ├── embed.py                # Step 2: Dense embedding generator (Sentence-Transformers)
 ├── build_index.py          # Step 3: FAISS vector index builder
-├── evaluate.py             # Step 4: Quantitative evaluation suite (Precision@K, MRR)
+├── evaluate.py             # Step 4: Quantitative evaluation suite (Precision, MRR)
 ├── project_report.md       # Comprehensive Mini-Project Technical Report
 ├── requirements.txt        # Python dependency manifest
 ├── utils/
