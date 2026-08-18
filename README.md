@@ -1,4 +1,4 @@
-# 🎓 Semantic Search Engine for College Syllabus & Study Materials
+#  Semantic Search Engine for College Syllabus & Study Materials
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.58.0-FF4B4B.svg?style=for-the-badge&logo=Streamlit&logoColor=white)](https://streamlit.io/)
@@ -13,39 +13,39 @@ Traditional search engines rely solely on exact keyword matching, which struggle
 
 ---
 
-## 🌟 Key Features
+##  Key Features
 
-- **📑 Multi-Format Document Ingestion**:
+- ** Multi-Format Document Ingestion**:
   - Automatically parses `.pdf`, `.pptx`, `.docx`, and `.txt` files from local college folders.
   - Automatically preserves document hierarchies, slide numbers, page numbers, and section headers.
   - Generates overlapping sliding-window passages (~100–120 words) with metadata.
   - Optional Wikipedia enrichment for foundational subject topics.
 
-- **🔍 Multi-Stage Hybrid Retrieval**:
+- ** Multi-Stage Hybrid Retrieval**:
   - **Dense Semantic Retrieval**: Bi-Encoder (`all-MiniLM-L6-v2`) generating 384-dimensional dense vectors stored in a FAISS `IndexFlatIP` index (cosine similarity).
   - **Sparse Lexical Retrieval**: TF-IDF vectorizer with sublinear term frequency scaling and n-gram analysis.
   - **Reciprocal Rank Fusion (RRF)**: Combines dense and sparse rankings with configurable smoothing parameter ($k=60$).
 
-- **🎯 Neural Re-Ranking**:
+- ** Neural Re-Ranking**:
   - Employs a Cross-Encoder (`cross-encoder/ms-marco-MiniLM-L-6-v2`) over the top candidates to compute joint token-level query-document attention scores.
 
-- **💡 Extractive QA & Conversational RAG**:
+- ** Extractive QA & Conversational RAG**:
   - **Extractive QA Reader**: Uses `deepset/roberta-base-squad2` to pinpoint exact span answers directly within course materials.
   - **RAG Academic Assistant**: Conversational assistant with cited document references grounded in your lecture notes.
   - **Text-to-Speech (TTS)**: Built-in audio playback for extracted answers using `gTTS`.
 
-- **🎙️ Voice Search & Multi-Backend Speech Recognition**:
+- ** Voice Search & Multi-Backend Speech Recognition**:
   - Supports microphone audio query input with automated speech-to-text transcription via Google SpeechRecognition, Hugging Face Whisper, or OpenAI Whisper.
 
-- **📊 2D Vector Space Projection & Cluster Visualization**:
+- ** 2D Vector Space Projection & Cluster Visualization**:
   - Interactive PCA dimensionality reduction to project high-dimensional document embeddings and user queries onto a 2D scatter plot using Plotly.
 
-- **🧪 Built-in Evaluation Benchmark**:
+- ** Built-in Evaluation Benchmark**:
   - Quantitative benchmark measuring **Precision@K**, **Mean Reciprocal Rank (MRR)**, latency, and hit-rate across Keyword, Semantic, and Hybrid+Re-rank engines.
 
 ---
 
-## 🏗️ Architecture & Search Pipeline
+##  Architecture & Search Pipeline
 
 ```mermaid
 graph TD
@@ -71,7 +71,7 @@ graph TD
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 .
@@ -100,7 +100,7 @@ graph TD
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1. Prerequisites
 - **Python 3.9+** (Tested on Python 3.9, 3.10, 3.11, 3.12, 3.14)
@@ -133,7 +133,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ### Quick Start (Launch Web App)
 The pre-built index and embeddings are already included in the repository. You can launch the application directly:
@@ -145,7 +145,7 @@ Open your browser and navigate to: **`http://localhost:8501`**
 
 ---
 
-## 🔄 End-to-End Pipeline Execution
+##  End-to-End Pipeline Execution
 
 If you want to re-ingest your own college documents or rebuild the vector index from scratch, execute the pipeline sequentially:
 
@@ -178,7 +178,7 @@ python evaluate.py
 
 ---
 
-## 📊 Benchmark & Evaluation Results
+##  Benchmark & Evaluation Results
 
 Tested on core computer science and deep learning syllabus queries:
 
@@ -194,7 +194,7 @@ Tested on core computer science and deep learning syllabus queries:
 
 ---
 
-## 🖥️ User Interface Overview
+##  User Interface Overview
 
 The Streamlit UI provides:
 1. **Search Bar with Voice Input**: Real-time keyword / semantic search or voice input via recorded audio files.
@@ -211,7 +211,7 @@ The Streamlit UI provides:
 
 ---
 
-## 🛠️ Tech Stack & Libraries
+##  Tech Stack & Libraries
 
 - **Language**: Python 3.9+
 - **Frontend / Web UI**: Streamlit, Plotly Express
@@ -224,18 +224,4 @@ The Streamlit UI provides:
 
 ---
 
-## 👥 Authors & Acknowledgements
 
-Developed as part of the **Foundations of Emerging Technologies** mini-project at the **School of Advanced Computing, Alliance University**:
-- **Meda Venkata Veera Karthik** (2411021060168)
-- **Lakkolla Puneeth Venkat Sai** (2411021060119)
-- **Ballola Charitha** (2411021060254)
-
-Under the guidance of:
-- **Dr. Krishnan R**, *Professor, Department of Computer Science and Engineering*
-
----
-
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
